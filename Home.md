@@ -1,3 +1,8 @@
-## Let's make a wiki
+# Let's make a wiki
+Future generations can come in and read this as a reference and continue to contribute to this doc!
 
-Hi all! I'm creating this page in hopes of getting others to contribute as well. I'm working on an integration with a popular PSA software and will be sharing methods/tips as I write it out. The hope is that future generations can come in and read this as a reference and continue to contribute to this doc!
+# Usage by example:
+* [[Accounting\Contact|Usage by example: Accounting\Contact]]
+
+# Gotchas:
+* When updating (Inventory) Items, error "Price List Item Code must be supplied" is thrown. "Code" was not part of the update request because it is not dirty. Must manually `$item->setDirty('Code');` to fulfill the requirement.
